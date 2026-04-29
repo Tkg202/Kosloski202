@@ -12,4 +12,6 @@ Meu nome é Thiago Kosloski
  
   - @tk._.977
  
-  
+   ![](https://media.tenor.com/EnnOmbmiknUAAAAm/yes.webp)
+
+  ![](https://media.tenor.com/awBMMpqR6BAAAAA1/meme-cringe.webp)      ![](https://media.tenor.com/7VH3ll9iwpQAAAAM/anime-troll.gif)
